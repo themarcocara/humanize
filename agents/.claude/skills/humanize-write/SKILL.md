@@ -1,5 +1,5 @@
 ---
-name: write-humanize
+name: humanize-write
 description: >
   Use whenever the user asks to "humanize", "make this sound more human", "rewrite to avoid AI
   detection", "make this less AI-sounding", "add a human voice", or "write like a person" — or asks
